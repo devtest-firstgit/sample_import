@@ -73,7 +73,6 @@ Before rebuilding the container, let's add **GitHub.copilot** to the list of ext
                 "ms-azuretools.vscode-azure-github-copilot",
 				"alexcvzz.vscode-sqlite",
 				"astro-build.astro-vscode",
-				"svelte.svelte-vscode",
 				"ms-python.python",
 				"ms-python.vscode-pylance"
 			]
@@ -86,15 +85,14 @@ Before rebuilding the container, let's add **GitHub.copilot** to the list of ext
     ```json
     "forwardPorts": [
 		4321,
-		5100,
-		5000
+		5100
 	],
     ```
 
 6. Just below the list of ports, add the command to run the startup script to the container definition:
 
     ```json
-    "postStartCommand": "chmod +x /workspaces/dog-shelter/scripts/start-app.sh && /workspaces/dog-shelter/scripts/start-app.sh",
+    "postStartCommand": "chmod +x /workspaces/pets-workshop/scripts/start-app.sh && /workspaces/pets-workshop/scripts/start-app.sh",
     ```
 
 You've now defined a custom container!
